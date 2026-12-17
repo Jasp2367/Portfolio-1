@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Jaspreet Singh | Game Developer and 3D Artist</title>
+  <meta name="description" content="Portfolio of Jaspreet Singh: game development, 3D art, web and AI-driven projects.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Space+Grotesk:wght@500;700&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="progress" id="progress"></div>
+  <div class="blobs" aria-hidden="true"><span></span><span></span><span></span></div>
+
+  <header class="nav">
+    <a class="logo" href="#home">JS<span>.</span></a>
+    <button class="menu" id="menu" aria-label="Open menu" aria-expanded="false">☰</button>
+    <nav id="links">
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#work">Work</a>
+      <a href="#journey">Journey</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <p class="hello rise">Hello, I'm</p>
+      <h1 class="rise d1">Jaspreet <span class="grad">Singh</span></h1>
+      <p class="role rise d2">I am a <span id="typed">Game Developer</span><span class="caret"></span></p>
+      <p class="lead rise d3">I create game worlds and 3D assets with distinctive art styles, and build projects with code and AI.</p>
+      <div class="actions rise d4">
+        <a class="btn primary" href="#work">See my work</a>
+        <a class="btn" href="#contact">Get in touch</a>
+      </div>
+    </section>
+
+    <section id="about">
+      <h2 class="reveal">About me</h2>
+      <p class="big reveal">I hold a BSc in Computer Systems from Riga Technical University. I work in Blender and Godot, write Python and web code, and have experience with Claude Code and AI-driven projects. I enjoy making games in both 2D and 3D.</p>
+    </section>
+
+    <section id="skills">
+      <h2 class="reveal">Skills</h2>
+      <div class="grid" id="skillGrid"></div>
+    </section>
+
+    <section id="work">
+      <h2 class="reveal">Work</h2>
+      <div class="filters reveal" id="filters"></div>
+      <div class="grid" id="projectGrid"></div>
+    </section>
+
+    <section id="journey">
+      <h2 class="reveal">Journey</h2>
+      <ol class="timeline">
+        <li class="reveal"><time>June 2024 – Present</time><h3>Independent 3D Asset Artist</h3><p>Creating 3D models, mainly firearms for first-person shooter games, and publishing them on Sketchfab.</p></li>
+        <li class="reveal"><time>July 2023 – February 2024</time><h3>Freelance Front-End Designer</h3><p>Designed websites and web interfaces for clients on Fiverr.</p></li>
+        <li class="reveal"><time>Education</time><h3>BSc in Computer Systems</h3><p>Riga Technical University, Riga.</p></li>
+      </ol>
+    </section>
+
+    <section id="contact" class="contact reveal">
+      <h2>Let's build something</h2>
+      <p>I'm open to roles in game development, 3D art and software.</p>
+      <div class="actions">
+        <a class="btn primary" href="mailto:jaspreet3083@gmail.com">Email me</a>
+        <button class="btn" id="copy">Copy email</button>
+      </div>
+      <div class="actions" id="social"></div>
+    </section>
+  </main>
+
+  <footer>© <span id="year"></span> Jaspreet Singh</footer>
+  <script src="script.js"></script>
+</body>
+</html>
