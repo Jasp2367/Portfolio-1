@@ -24,6 +24,22 @@ const calm = matchMedia("(prefers-reduced-motion: reduce)").matches;
 document.documentElement.classList.add("js");
 $("year").textContent = new Date().getFullYear();
 
+const themeButton = $("theme");
+function setTheme(theme) {
+  document.documentElement.dataset.theme = theme;
+  const nextTheme = theme === "light" ? "dark" : "light";
+  themeButton.setAttribute("aria-label", `Switch to ${nextTheme} mode`);
+  try {
+    localStorage.setItem("theme", theme);
+  } catch (e) {
+    // Theme changes still work for this page when storage is unavailable.
+  }
+}
+setTheme(document.documentElement.dataset.theme);
+themeButton.onclick = () => setTheme(
+  document.documentElement.dataset.theme === "light" ? "dark" : "light"
+);
+
 function make(tag, cls, text) {
   const el = document.createElement(tag);
   if (cls) el.className = cls;
